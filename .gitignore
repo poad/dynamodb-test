@@ -108,3 +108,5 @@ src/*.js
 
 __test__/*.d.ts
 __test__/*.js
+
+.DS_Store
