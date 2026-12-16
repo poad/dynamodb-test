@@ -190,10 +190,10 @@ importers:
     dependencies:
       '@aws-sdk/client-dynamodb':
         specifier: ^3.1184.0
-        version: 3.1186.0
+        version: 3.1187.0
       '@aws-sdk/util-dynamodb':
         specifier: ^3.996.9
-        version: 3.996.10(@aws-sdk/client-dynamodb@3.1186.0)
+        version: 3.996.10(@aws-sdk/client-dynamodb@3.1187.0)
     devDependencies:
       '@types/node':
         specifier: ^26.6.11
@@ -213,8 +213,8 @@ importers:
 
 packages:
 
-  '@aws-sdk/client-dynamodb@3.1186.0':
-    resolution: {integrity: sha512-6LUX7b1JNdEdF5nYT/P8PGqAgpeuIhz+7neMs2fVRtXHClp935M5CxnP6x4HVRv2hG81QZLfCNpudR1KjpdBHA==}
+  '@aws-sdk/client-dynamodb@3.1187.0':
+    resolution: {integrity: sha512-ysvQfjOUxeeM/4dsSViyUNXpTGkWVCoPDqIgBa82LGztfwqvweQkNiBPNjT2PeCs0F3LS9yffNB8L3By2OLrBQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.3':
@@ -409,8 +409,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
   '@smithy/core@3.42.0':
     resolution: {integrity: sha512-qyh3zXvxCWOLWa6cyQEsyEDDIwUoBExz6cp5Aj2LOwbO3mgrFB8POL0wggbCXRrUt7gRDkgmVH3w2TP/UBiuFA==}
@@ -988,7 +988,7 @@ packages:
 
 snapshots:
 
-  '@aws-sdk/client-dynamodb@3.1186.0':
+  '@aws-sdk/client-dynamodb@3.1187.0':
     dependencies:
       '@aws-sdk/core': 3.981.3
       '@aws-sdk/credential-provider-node': 3.972.101
@@ -1148,9 +1148,9 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/util-dynamodb@3.996.10(@aws-sdk/client-dynamodb@3.1186.0)':
+  '@aws-sdk/util-dynamodb@3.996.10(@aws-sdk/client-dynamodb@3.1187.0)':
     dependencies:
-      '@aws-sdk/client-dynamodb': 3.1186.0
+      '@aws-sdk/client-dynamodb': 3.1187.0
       tslib: 2.9.1
 
   '@aws-sdk/xml-builder@3.972.44':
@@ -1221,7 +1221,7 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.4.0':
     optional: true
 
-  '@rolldown/pluginutils@1.1.1': {}
+  '@rolldown/pluginutils@1.1.2': {}
 
   '@smithy/core@3.42.0':
     dependencies:
@@ -1444,7 +1444,7 @@ snapshots:
   rolldown@1.4.0:
     dependencies:
       '@oxc-project/types': 0.161.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.4.0
       '@rolldown/binding-android-arm64': 1.4.0
