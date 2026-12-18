@@ -190,14 +190,14 @@ importers:
     dependencies:
       '@aws-sdk/client-dynamodb':
         specifier: ^3.1184.0
-        version: 3.1188.0
+        version: 3.1189.0
       '@aws-sdk/util-dynamodb':
         specifier: ^3.996.9
-        version: 3.996.10(@aws-sdk/client-dynamodb@3.1188.0)
+        version: 3.996.10(@aws-sdk/client-dynamodb@3.1189.0)
     devDependencies:
       '@types/node':
         specifier: ^26.6.11
-        version: 26.6.11
+        version: 26.6.12
       node:
         specifier: runtime:^26.15.0
         version: runtime:26.15.0
@@ -206,15 +206,15 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.1
-        version: 8.4.2(@types/node@26.6.11)
+        version: 8.4.2(@types/node@26.6.12)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11))
+        version: 5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12))
 
 packages:
 
-  '@aws-sdk/client-dynamodb@3.1188.0':
-    resolution: {integrity: sha512-d/57qxlqV+9AtHee1x0Wy+Gef+87uXeHs7xChQw6IUt/MBLCmV9AbBzFRfsGIwpFggjMrixIaQc80YOE4kZ1cA==}
+  '@aws-sdk/client-dynamodb@3.1189.0':
+    resolution: {integrity: sha512-bHiscJdwnlzh5GD7vXlvJcKedGXRrXHjBJYH203ss/MubyWUSe16znC9gezAydrwz4qXE0Pu8vqoNtugyoz6GQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.4':
@@ -445,8 +445,8 @@ packages:
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -988,7 +988,7 @@ packages:
 
 snapshots:
 
-  '@aws-sdk/client-dynamodb@3.1188.0':
+  '@aws-sdk/client-dynamodb@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -1148,9 +1148,9 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/util-dynamodb@3.996.10(@aws-sdk/client-dynamodb@3.1188.0)':
+  '@aws-sdk/util-dynamodb@3.996.10(@aws-sdk/client-dynamodb@3.1189.0)':
     dependencies:
-      '@aws-sdk/client-dynamodb': 3.1188.0
+      '@aws-sdk/client-dynamodb': 3.1189.0
       tslib: 2.9.1
 
   '@aws-sdk/xml-builder@3.972.45':
@@ -1265,7 +1265,7 @@ snapshots:
 
   '@types/estree@1.0.11': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -1329,14 +1329,14 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.11))':
+  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.11)
+      vite: 8.4.2(@types/node@26.6.12)
 
   '@vitest/spy@5.1.2': {}
 
@@ -1503,7 +1503,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  vite@8.4.2(@types/node@26.6.11):
+  vite@8.4.2(@types/node@26.6.12):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -1511,14 +1511,14 @@ snapshots:
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)):
+  vitest@5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.11))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -1529,10 +1529,10 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.11)
+      vite: 8.4.2(@types/node@26.6.12)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
     transitivePeerDependencies:
       - msw
 
