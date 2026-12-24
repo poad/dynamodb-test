@@ -189,10 +189,10 @@ importers:
   .:
     dependencies:
       '@aws-sdk/client-dynamodb':
-        specifier: ^3.1191.0
+        specifier: ^3.1192.0
         version: 3.1192.0
       '@aws-sdk/util-dynamodb':
-        specifier: ^3.996.10
+        specifier: ^3.996.11
         version: 3.996.11(@aws-sdk/client-dynamodb@3.1192.0)
     devDependencies:
       '@types/node':

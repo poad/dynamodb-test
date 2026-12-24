@@ -12,8 +12,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1191.0",
-    "@aws-sdk/util-dynamodb": "^3.996.10"
+    "@aws-sdk/client-dynamodb": "^3.1192.0",
+    "@aws-sdk/util-dynamodb": "^3.996.11"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
